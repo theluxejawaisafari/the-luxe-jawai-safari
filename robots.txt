@@ -1,8 +1,17 @@
 User-agent: *
 Allow: /
 
+# Allow ChatGPT Search discovery
 User-agent: OAI-SearchBot
 Allow: /
+
+# Allow user-initiated page fetches; this is not the ChatGPT Search crawler
+User-agent: ChatGPT-User
+Allow: /
+
+# GPTBot is separate from ChatGPT Search; this site allows Search but opts out of training crawl
+User-agent: GPTBot
+Disallow: /
 
 User-agent: Googlebot
 Allow: /
